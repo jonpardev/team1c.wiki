@@ -2,7 +2,7 @@
   * _id
   * title: String
   * createdUser: String; _id of User who created the survey
-  * expiryDate: ???; the date the User wanted to expose the Survey
+  * expiryDate: ???; the date that the Survey will be exposed
   * questions: Array;
     * question
     * q_order
