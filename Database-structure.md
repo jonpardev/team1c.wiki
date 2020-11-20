@@ -15,4 +15,4 @@
   * username: String
   * password or hash/salt
   * role: [User|Admin]
-  * email
+  * email: String
